@@ -1,0 +1,63 @@
+# social-scan
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Buscador de perfiles públicos en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra.
+
+## Main files
+
+- `scripts/build_release.sh`
+- `social_scan/catalog.py`
+- `social_scan/cli.py`
+- `social_scan/engines.py`
+- `social_scan/networks.py`
+- `social_scan/report.py`
+- `social_scan/scanner.py`
+- `tests/test_networks.py`
+- `tests/test_social_scan.py`
+- `tools/build_catalog.py`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/social-scan.git
+cd social-scan
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git clone https://github.com/BENDER35/social-scan.git
+cd social-scan
+python3 -m pip install -e .        # opcional, crea el comando social-scan
+./bin/social-scan octocat
+unzip social-scan-1.0.0.zip
+cd social-scan-1.0.0 && ./bin/social-scan --self-test
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/social-scan`
+- GitLab: `BENDER_5000/social-scan`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.

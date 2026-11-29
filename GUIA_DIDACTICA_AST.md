@@ -1,0 +1,66 @@
+# Guía didáctica: social-scan
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `scripts/build_release.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Buscador de perfiles públicos en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/social-scan.git
+cd social-scan
+chmod +x scripts/build_release.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./scripts/build_release.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+git clone https://github.com/BENDER35/social-scan.git
+cd social-scan
+python3 -m pip install -e .        # opcional, crea el comando social-scan
+./bin/social-scan octocat
+unzip social-scan-1.0.0.zip
+cd social-scan-1.0.0 && ./bin/social-scan --self-test
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x scripts/build_release.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Buscador de perfiles públicos en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra..
