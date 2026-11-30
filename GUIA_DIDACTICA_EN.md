@@ -64,3 +64,9 @@ cd social-scan-1.0.0 && ./bin/social-scan --self-test
 - **dry-run**: simulation that changes nothing.
 
 For more context: Buscador de perfiles públicos en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra..
+
+## Appendix: Windows
+
+1. Install WSL2 with `wsl --install` and work from the Ubuntu distribution.
+2. To sync mirrors from PowerShell, set `GITLAB_TOKEN` or `GH_TOKEN` and run the corresponding `.ps1` in `scripts/`.
+3. Verify with `git status` and `git ls-remote` on both platforms.
