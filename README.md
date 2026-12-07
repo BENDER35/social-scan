@@ -1,4 +1,9 @@
-# social-scan
+# Mirror Status
+- GitHub: https://github.com/BENDER35/social-scan
+- GitLab: https://gitlab.com/BENDER_5000/social-scan
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Buscador de **perfiles públicos** en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra.
 
