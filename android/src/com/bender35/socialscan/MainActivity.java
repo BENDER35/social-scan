@@ -37,7 +37,7 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public String termuxCommand() {
             String name = REPO.substring(REPO.lastIndexOf('/') + 1);
-            return "pkg install -y python git && cd ~ && " +
+            return "pkg install -y python git findutils && cd ~ && " +
                    "(cd " + name + " 2>/dev/null && git pull || git clone https://github.com/" + REPO + ".git) && " +
                    "cd " + name + " && bash " + SCRIPT;
         }
